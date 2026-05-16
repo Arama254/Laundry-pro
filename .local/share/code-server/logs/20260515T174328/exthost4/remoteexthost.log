@@ -1,0 +1,18 @@
+2026-05-15 18:14:03.039 [info] Extension host with pid 4183 started
+2026-05-15 18:14:03.072 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/-69ddb3e/vscode.lock': Lock acquired.
+2026-05-15 18:14:03.787 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-05-15 18:14:03.795 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-05-15 18:14:04.843 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-05-15 18:14:05.155 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-05-15 18:14:05.158 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-05-15 18:14:06.283 [info] Eager extensions activated
+2026-05-15 18:14:06.285 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-05-15 18:14:06.289 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-05-15 18:14:20.301 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-05-15 18:20:52.173 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2026-05-15 18:26:54.358 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-05-15 18:26:54.364 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-05-15 18:26:54.367 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-05-15 18:27:08.837 [info] Extension host terminating: received terminate message from renderer
+2026-05-15 18:27:08.841 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/-69ddb3e/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2026-05-15 18:27:09.180 [info] Extension host with pid 4183 exiting with code 0

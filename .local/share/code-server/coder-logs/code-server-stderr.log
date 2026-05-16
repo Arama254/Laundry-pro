@@ -1,0 +1,135 @@
+[17:43:29] Error: Unable to retrieve mac address (unexpected format)
+    at bH (file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:78:20289)
+    at SH (file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:78:20666)
+    at async file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:78:20583
+    at async Promise.all (index 2)
+    at async bq (file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:197:413)
+    at async Aq (file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:198:1392)
+[17:43:29] Error: Unsupported platform
+    at Object.<anonymous> (/data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/@vscode/deviceid/dist/index.js:24:11)
+    at Module._compile (node:internal/modules/cjs/loader:1705:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Module._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at cjsLoader (node:internal/modules/esm/translators:309:5)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/translators:202:7)
+    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:665:26)
+    at async kH (file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:78:20973)
+    at async Promise.all (index 4)
+    at async bq (file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:197:413)
+    at async Aq (file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:198:1392)
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+[18:08:14] [File Watcher (node.js)] Failed to watch /system/bin for changes using fs.watch() (Error: EACCES: permission denied, watch '/system/bin')
+[18:08:14] [File Watcher (node.js)] Failed to watch /vendor/bin for changes using fs.watch() (Error: EACCES: permission denied, watch '/vendor/bin')
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vscode-regexp-languagedetection/dist/index.js
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+[18:14:22] [File Watcher (node.js)] Failed to watch /system/bin for changes using fs.watch() (Error: EACCES: permission denied, watch '/system/bin')
+[18:14:22] [File Watcher (node.js)] Failed to watch /vendor/bin for changes using fs.watch() (Error: EACCES: permission denied, watch '/vendor/bin')
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/@xterm/addon-ligatures/lib/addon-ligatures.js
+[18:27:11] Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20) {
+  errno: -104,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+Error: Unexpected SIGPIPE
+    at process.<anonymous> (file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:214:10266)
+    at process.emit (node:events:531:35)
+[18:27:30] Error: Unexpected SIGPIPE
+    at process.<anonymous> (file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:198:1301)
+    at process.emit (node:events:531:35)
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+[18:28:59] [File Watcher (node.js)] Failed to watch /system/bin for changes using fs.watch() (Error: EACCES: permission denied, watch '/system/bin')
+[18:29:00] [File Watcher (node.js)] Failed to watch /vendor/bin for changes using fs.watch() (Error: EACCES: permission denied, watch '/vendor/bin')
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/@xterm/addon-ligatures/lib/addon-ligatures.js
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+[18:41:38] [File Watcher (node.js)] Failed to watch /system/bin for changes using fs.watch() (Error: EACCES: permission denied, watch '/system/bin')
+[18:41:38] [File Watcher (node.js)] Failed to watch /vendor/bin for changes using fs.watch() (Error: EACCES: permission denied, watch '/vendor/bin')
+[18:41:48] RequestStore#acceptReply was called without receiving a matching request 146
+[18:41:48] RequestStore#acceptReply was called without receiving a matching request 147
+[18:41:48] RequestStore#acceptReply was called without receiving a matching request 148
+[18:41:48] RequestStore#acceptReply was called without receiving a matching request 149
+[18:41:48] RequestStore#acceptReply was called without receiving a matching request 150
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+[18:43:47] Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20) {
+  errno: -104,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}
+[18:43:47] Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20) {
+  errno: -104,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}
+[18:43:47] Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20) {
+  errno: -104,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}
+[18:44:18] [File Watcher (node.js)] Failed to watch /system/bin for changes using fs.watch() (Error: EACCES: permission denied, watch '/system/bin')
+[18:44:18] [File Watcher (node.js)] Failed to watch /vendor/bin for changes using fs.watch() (Error: EACCES: permission denied, watch '/vendor/bin')
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+[18:48:11] [File Watcher (node.js)] Failed to watch /system/bin for changes using fs.watch() (Error: EACCES: permission denied, watch '/system/bin')
+[18:48:11] [File Watcher (node.js)] Failed to watch /vendor/bin for changes using fs.watch() (Error: EACCES: permission denied, watch '/vendor/bin')
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+[08:34:08] Error: Unable to retrieve mac address (unexpected format)
+    at bH (file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:78:20289)
+    at SH (file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:78:20666)
+    at async file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:78:20583
+    at async Promise.all (index 2)
+    at async bq (file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:197:413)
+    at async Aq (file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:198:1392)
+[08:34:08] Error: Unsupported platform
+    at Object.<anonymous> (/data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/@vscode/deviceid/dist/index.js:24:11)
+    at Module._compile (node:internal/modules/cjs/loader:1705:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1838:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Module._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at cjsLoader (node:internal/modules/esm/translators:309:5)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/translators:202:7)
+    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:665:26)
+    at async kH (file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:78:20973)
+    at async Promise.all (index 4)
+    at async bq (file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:197:413)
+    at async Aq (file:///data/data/com.termux/files/usr/lib/code-server/lib/vscode/out/server-main.js:198:1392)
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/vsda/rust/web/vsda.js
+[08:41:28] [File Watcher (node.js)] Failed to watch /system/bin for changes using fs.watch() (Error: EACCES: permission denied, watch '/system/bin')
+[08:41:28] [File Watcher (node.js)] Failed to watch /vendor/bin for changes using fs.watch() (Error: EACCES: permission denied, watch '/vendor/bin')
+File not found: /data/data/com.termux/files/usr/lib/code-server/lib/vscode/node_modules/@xterm/addon-ligatures/lib/addon-ligatures.js

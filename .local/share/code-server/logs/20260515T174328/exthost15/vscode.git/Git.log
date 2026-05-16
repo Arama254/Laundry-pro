@@ -1,0 +1,65 @@
+2026-05-15 19:36:45.577 [info] [main] Log level: Info
+2026-05-15 19:36:45.578 [info] [main] Validating found git in: "git"
+2026-05-15 19:36:45.578 [info] [main] Using git "2.54.0" from "git"
+2026-05-15 19:36:45.578 [info] [Model][doInitialScan] Initial repository scan started
+2026-05-15 19:36:45.578 [info] > git rev-parse --show-toplevel [25ms]
+2026-05-15 19:36:45.578 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 19:36:45.587 [info] > git rev-parse --show-toplevel [25ms]
+2026-05-15 19:36:45.587 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 19:36:45.642 [info] > git rev-parse --show-toplevel [31ms]
+2026-05-15 19:36:45.643 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 19:36:45.692 [info] > git rev-parse --show-toplevel [25ms]
+2026-05-15 19:36:45.693 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 19:36:45.736 [info] > git rev-parse --show-toplevel [20ms]
+2026-05-15 19:36:45.736 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 19:36:45.778 [info] > git rev-parse --show-toplevel [21ms]
+2026-05-15 19:36:45.779 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 19:36:45.827 [info] > git rev-parse --show-toplevel [26ms]
+2026-05-15 19:36:45.916 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [58ms]
+2026-05-15 19:36:46.637 [info] [Model][openRepository] Opened repository (path): /data/data/com.termux/files/home/business_books
+2026-05-15 19:36:46.638 [info] [Model][openRepository] Opened repository (real path): /data/data/com.termux/files/home/business_books
+2026-05-15 19:36:46.638 [info] [Model][openRepository] Opened repository (kind): repository
+2026-05-15 19:36:46.715 [info] > git config --get commit.template [31ms]
+2026-05-15 19:36:46.748 [info] > git rev-parse --show-toplevel [45ms]
+2026-05-15 19:36:46.748 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 19:36:46.776 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-05-15 19:36:46.783 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [44ms]
+2026-05-15 19:36:46.862 [info] > git status -z -uall [49ms]
+2026-05-15 19:36:46.868 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [26ms]
+2026-05-15 19:36:46.962 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [46ms]
+2026-05-15 19:36:46.998 [info] > git config --get commit.template [40ms]
+2026-05-15 19:36:47.024 [info] > git config --get --local branch.main.vscode-merge-base [34ms]
+2026-05-15 19:36:47.025 [warning] [Git][config] git config failed: Failed to execute git
+2026-05-15 19:36:47.051 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [33ms]
+2026-05-15 19:36:47.110 [info] > git status -z -uall [31ms]
+2026-05-15 19:36:47.111 [info] > git reflog main --grep-reflog=branch: Created from *. [64ms]
+2026-05-15 19:36:47.154 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [48ms]
+2026-05-15 19:36:47.177 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [48ms]
+2026-05-15 19:36:47.178 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-05-15 19:36:47.178 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-05-15 19:36:47.789 [info] > git rev-parse --show-toplevel [21ms]
+2026-05-15 19:36:47.789 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 19:36:47.845 [info] > git rev-parse --show-toplevel [34ms]
+2026-05-15 19:36:47.845 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 19:36:47.864 [info] > git check-ignore -v -z --stdin [25ms]
+2026-05-15 19:36:50.514 [info] > git rev-parse --show-toplevel [48ms]
+2026-05-15 19:36:50.515 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 19:36:50.567 [info] > git rev-parse --show-toplevel [23ms]
+2026-05-15 19:36:50.567 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 19:36:51.195 [info] > git rev-parse --show-toplevel [30ms]
+2026-05-15 19:36:51.195 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 19:36:51.244 [info] > git rev-parse --show-toplevel [21ms]
+2026-05-15 19:36:51.244 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).

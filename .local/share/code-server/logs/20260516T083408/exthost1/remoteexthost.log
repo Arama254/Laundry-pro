@@ -1,0 +1,16 @@
+2026-05-16 08:39:59.967 [info] Extension host with pid 23038 started
+2026-05-16 08:39:59.967 [error] Error: EEXIST: file already exists, open '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/1883a1d7/vscode.lock'
+2026-05-16 08:39:59.972 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/1883a1d7/vscode.lock': Could not acquire lock, checking if the file is stale.
+2026-05-16 08:39:59.978 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/1883a1d7/vscode.lock': The pid 7138 appears to be gone.
+2026-05-16 08:39:59.979 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/1883a1d7/vscode.lock': Deleting a stale lock.
+2026-05-16 08:40:00.034 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/1883a1d7/vscode.lock': Lock acquired.
+2026-05-16 08:40:01.479 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-05-16 08:40:01.493 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-05-16 08:40:02.285 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-05-16 08:40:02.693 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-05-16 08:40:02.696 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-05-16 08:40:03.799 [info] Eager extensions activated
+2026-05-16 08:40:03.801 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-05-16 08:40:03.805 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-05-16 08:41:26.929 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-05-16 08:43:14.424 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'

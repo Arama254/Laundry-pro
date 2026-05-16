@@ -1,0 +1,10 @@
+2026-05-15 19:36:42.649 [info] Extension host with pid 7138 started
+2026-05-15 19:36:42.760 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/1883a1d7/vscode.lock': Lock acquired.
+2026-05-15 19:36:43.330 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-05-15 19:36:43.341 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-05-15 19:36:44.036 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-05-15 19:36:44.328 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-05-15 19:36:44.330 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-05-15 19:36:45.309 [info] Eager extensions activated
+2026-05-15 19:36:45.311 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-05-15 19:36:45.315 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'

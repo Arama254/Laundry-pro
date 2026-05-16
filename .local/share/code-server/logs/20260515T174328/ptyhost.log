@@ -1,0 +1,20 @@
+2026-05-15 18:14:06.519 [info] Expanding terminal instance, old id -69ddb3e-1 -> new id undefined
+2026-05-15 18:14:18.205 [warning] Persistent process "1": Process had no disconnect runners but was an orphan
+2026-05-15 18:14:18.206 [info] Persistent process reconnection "1"
+2026-05-15 18:14:18.560 [info] Persistent process "1": Replaying 30 chars and 1 size events
+2026-05-15 18:28:47.358 [info] Expanding terminal instance, old id -69ddb3e-1 -> new id undefined
+2026-05-15 18:28:55.981 [warning] Persistent process "1": Process had no disconnect runners but was an orphan
+2026-05-15 18:28:55.982 [info] Persistent process reconnection "1"
+2026-05-15 18:28:56.231 [info] Persistent process "1": Replaying 1091 chars and 1 size events
+2026-05-15 18:40:44.606 [info] Expanding terminal instance, old id -69ddb3e-1 -> new id undefined
+2026-05-15 18:41:36.859 [warning] Persistent process "1": Process had no disconnect runners but was an orphan
+2026-05-15 18:41:36.860 [info] Persistent process reconnection "1"
+2026-05-15 18:41:37.189 [info] Persistent process "1": Replaying 1091 chars and 1 size events
+2026-05-15 18:43:41.791 [info] Expanding terminal instance, old id -69ddb3e-1 -> new id undefined
+2026-05-15 18:44:15.838 [warning] Persistent process "1": Process had no disconnect runners but was an orphan
+2026-05-15 18:44:15.839 [info] Persistent process reconnection "1"
+2026-05-15 18:44:16.073 [info] Persistent process "1": Replaying 1091 chars and 1 size events
+2026-05-15 18:48:04.612 [info] Expanding terminal instance, old id -69ddb3e-1 -> new id undefined
+2026-05-15 18:48:08.581 [warning] Persistent process "1": Process had no disconnect runners but was an orphan
+2026-05-15 18:48:08.581 [info] Persistent process reconnection "1"
+2026-05-15 18:48:08.664 [info] Persistent process "1": Replaying 1091 chars and 1 size events

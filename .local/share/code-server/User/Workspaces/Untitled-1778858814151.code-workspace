@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"uri": "vscode-remote://127.0.0.1:8080/data/data/com.termux/files/home"
+		},
+		{
+			"uri": "vscode-remote://127.0.0.1:8080/data/data/com.termux/files/home/laundry-pro"
+		}
+	],
+	"remoteAuthority": "127.0.0.1:8080",
+	"settings": {}
+}

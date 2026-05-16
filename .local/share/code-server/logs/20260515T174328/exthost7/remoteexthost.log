@@ -1,0 +1,8 @@
+2026-05-15 18:41:24.386 [info] Extension host with pid 16177 started
+2026-05-15 18:41:24.386 [error] Error: EEXIST: file already exists, open '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/1883a1d7/vscode.lock'
+2026-05-15 18:41:24.389 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/1883a1d7/vscode.lock': Could not acquire lock, checking if the file is stale.
+2026-05-15 18:41:24.394 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/1883a1d7/vscode.lock': The lock does not look stale, elapsed: 475 ms, giving up.
+2026-05-15 18:41:24.479 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/1883a1d7-1/vscode.lock': Lock acquired.
+2026-05-15 18:47:42.894 [info] Extension host terminating: renderer disconnected for too long (2)
+2026-05-15 18:47:42.909 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/1883a1d7-1/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2026-05-15 18:47:43.007 [info] Extension host with pid 16177 exiting with code 0

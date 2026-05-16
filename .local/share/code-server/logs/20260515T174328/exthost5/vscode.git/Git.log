@@ -1,0 +1,77 @@
+2026-05-15 18:28:48.082 [info] [main] Log level: Info
+2026-05-15 18:28:48.082 [info] [main] Validating found git in: "git"
+2026-05-15 18:28:48.082 [info] [main] Using git "2.54.0" from "git"
+2026-05-15 18:28:48.082 [info] [Model][doInitialScan] Initial repository scan started
+2026-05-15 18:28:48.082 [info] > git rev-parse --show-toplevel [61ms]
+2026-05-15 18:28:48.082 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 18:28:48.082 [info] > git rev-parse --show-toplevel [27ms]
+2026-05-15 18:28:48.082 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 18:28:48.082 [info] > git rev-parse --show-toplevel [34ms]
+2026-05-15 18:28:48.082 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 18:28:48.082 [info] > git rev-parse --show-toplevel [42ms]
+2026-05-15 18:28:48.083 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 18:28:48.083 [info] > git rev-parse --show-toplevel [27ms]
+2026-05-15 18:28:48.083 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 18:28:48.083 [info] > git rev-parse --show-toplevel [98ms]
+2026-05-15 18:28:48.089 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [57ms]
+2026-05-15 18:28:49.504 [info] [Model][openRepository] Opened repository (path): /data/data/com.termux/files/home/business_books
+2026-05-15 18:28:49.504 [info] [Model][openRepository] Opened repository (real path): /data/data/com.termux/files/home/business_books
+2026-05-15 18:28:49.504 [info] [Model][openRepository] Opened repository (kind): repository
+2026-05-15 18:28:49.624 [info] > git config --get commit.template [59ms]
+2026-05-15 18:28:49.707 [info] > git rev-parse --show-toplevel [96ms]
+2026-05-15 18:28:49.707 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 18:28:49.746 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-05-15 18:28:49.752 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [58ms]
+2026-05-15 18:28:49.942 [info] > git status -z -uall [152ms]
+2026-05-15 18:28:49.955 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [25ms]
+2026-05-15 18:28:50.095 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [74ms]
+2026-05-15 18:28:50.146 [info] > git config --get commit.template [64ms]
+2026-05-15 18:28:50.231 [info] > git config --get --local branch.main.vscode-merge-base [92ms]
+2026-05-15 18:28:50.232 [warning] [Git][config] git config failed: Failed to execute git
+2026-05-15 18:28:50.283 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [82ms]
+2026-05-15 18:28:50.365 [info] > git status -z -uall [57ms]
+2026-05-15 18:28:50.369 [info] > git reflog main --grep-reflog=branch: Created from *. [103ms]
+2026-05-15 18:28:50.426 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [72ms]
+2026-05-15 18:28:50.454 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [32ms]
+2026-05-15 18:28:50.454 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-05-15 18:28:50.454 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-05-15 18:28:51.359 [info] > git rev-parse --show-toplevel [28ms]
+2026-05-15 18:28:51.360 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 18:28:51.945 [info] > git check-ignore -v -z --stdin [47ms]
+2026-05-15 18:28:54.073 [info] > git rev-parse --show-toplevel [25ms]
+2026-05-15 18:28:54.073 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 18:28:54.332 [info] > git rev-parse --show-toplevel [67ms]
+2026-05-15 18:28:54.332 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 18:28:54.490 [info] > git rev-parse --show-toplevel [121ms]
+2026-05-15 18:28:54.490 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 18:28:54.637 [info] > git rev-parse --show-toplevel [93ms]
+2026-05-15 18:28:54.637 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 18:28:54.767 [info] > git rev-parse --show-toplevel [72ms]
+2026-05-15 18:28:54.768 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 18:28:54.828 [info] > git rev-parse --show-toplevel [33ms]
+2026-05-15 18:28:54.828 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 18:28:59.687 [info] > git rev-parse --show-toplevel [27ms]
+2026-05-15 18:28:59.692 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 18:29:00.595 [info] > git rev-parse --show-toplevel [42ms]
+2026-05-15 18:29:00.595 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 18:29:01.599 [info] > git rev-parse --show-toplevel [27ms]
+2026-05-15 18:29:01.600 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-05-15 18:30:11.056 [info] > git rev-parse --show-toplevel [173ms]
+2026-05-15 18:30:11.058 [info] fatal: not a git repository (or any parent up to mount point /data/data)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).

@@ -1,0 +1,19 @@
+2026-05-15 18:46:13.960 [info] Extension host with pid 25821 started
+2026-05-15 18:46:13.960 [error] Error: EEXIST: file already exists, open '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/-69ddb3e/vscode.lock'
+2026-05-15 18:46:13.964 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/-69ddb3e/vscode.lock': Could not acquire lock, checking if the file is stale.
+2026-05-15 18:46:13.981 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/-69ddb3e/vscode.lock': The lock does not look stale, elapsed: 231 ms, giving up.
+2026-05-15 18:46:14.120 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/-69ddb3e-1/vscode.lock': Lock acquired.
+2026-05-15 18:46:19.904 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-05-15 18:46:19.917 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-05-15 18:46:19.921 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-05-15 18:46:19.924 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-05-15 18:46:19.928 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-05-15 18:46:19.932 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onLanguage:json'
+2026-05-15 18:46:22.213 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-05-15 18:46:22.860 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-05-15 18:46:22.864 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-05-15 18:46:24.799 [info] Eager extensions activated
+2026-05-15 18:46:24.802 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-05-15 18:46:24.807 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-05-15 18:48:08.958 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-05-15 18:49:26.107 [info] ExtensionService#_doActivateExtension vscode.html-language-features, startup: false, activationEvent: 'onLanguage:html'

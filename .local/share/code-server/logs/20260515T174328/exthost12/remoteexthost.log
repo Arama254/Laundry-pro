@@ -1,0 +1,17 @@
+2026-05-15 18:43:37.807 [info] Extension host with pid 21151 started
+2026-05-15 18:43:37.807 [error] Error: EEXIST: file already exists, open '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/-69ddb3e/vscode.lock'
+2026-05-15 18:43:37.819 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/-69ddb3e/vscode.lock': Could not acquire lock, checking if the file is stale.
+2026-05-15 18:43:37.861 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/-69ddb3e/vscode.lock': The lock does not look stale, elapsed: 221 ms, giving up.
+2026-05-15 18:43:38.340 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/-69ddb3e-1/vscode.lock': Lock acquired.
+2026-05-15 18:43:39.119 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-05-15 18:43:39.131 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-05-15 18:43:40.703 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-05-15 18:43:40.962 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-05-15 18:43:41.936 [info] Eager extensions activated
+2026-05-15 18:43:41.940 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-05-15 18:43:41.945 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-05-15 18:44:15.947 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2026-05-15 18:44:16.422 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-05-15 18:45:34.200 [info] Extension host terminating: received terminate message from renderer
+2026-05-15 18:45:34.208 [info] Lock '/data/data/com.termux/files/home/.local/share/code-server/User/workspaceStorage/-69ddb3e-1/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2026-05-15 18:45:34.461 [info] Extension host with pid 21151 exiting with code 0
